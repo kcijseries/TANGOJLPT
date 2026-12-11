@@ -1,5 +1,5 @@
 # 🦊 Tango – JLPT Japanese Study Companion
-<CENTER><img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/b2ec7073-6b42-4b44-a16f-740d5d4d66d3" /></CENTER>CENTER>
+<CENTER><img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/b2ec7073-6b42-4b44-a16f-740d5d4d66d3" /></CENTER>CENTER>
 
 
 **Learn Japanese with Tango Kun!**
